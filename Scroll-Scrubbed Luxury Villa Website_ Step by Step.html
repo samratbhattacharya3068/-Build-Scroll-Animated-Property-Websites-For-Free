@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Scroll-Scrubbed Luxury Villa Website: Step by Step</title>
+<style>
+:root{--bg:#0d0618;--card:#1a0f2e;--ink:#fbeaff;--mute:#b9a8d9;--line:#3d2566;--acc:#ff3d9a;--code:#07030f;--codeink:#e8fbff;--chk:#0a2a2c;--chkb:#00e5d4;--warn:#2d1a05;--warnb:#ff9a3c;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 500px at 85% -5%,#ff2e8855,transparent 60%),radial-gradient(800px 500px at 0% 20%,#00e5d433,transparent 60%),var(--bg);background-attachment:fixed;color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:820px;margin:0 auto;padding:0 20px}
+header{position:relative;overflow:hidden;margin-top:24px;padding:44px 28px 28px;border-radius:16px;color:#fff;background:repeating-linear-gradient(0deg,transparent 0 6px,#0d061826 6px 8px),linear-gradient(180deg,#2b0a5a 0%,#c2188f 45%,#ff5a5f 75%,#ffb347 100%);box-shadow:0 0 40px #ff2e8855;border:1px solid #ffffff33}
+.k{font:700 12px/1 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#ffe9a8}
+h1{font-family:"Arial Black",Impact,system-ui,sans-serif;font-style:italic;text-transform:uppercase;font-size:clamp(28px,6vw,46px);line-height:1.08;margin:14px 0;color:#fff;text-shadow:0 0 18px #ff2e88,3px 3px 0 #2b0a5a}
+h2{font-family:"Arial Black",Impact,system-ui,sans-serif;font-style:italic;text-transform:uppercase;letter-spacing:.03em;font-size:26px;margin:56px 0 8px;background:linear-gradient(90deg,#ff3d9a,#ffb347);-webkit-background-clip:text;background-clip:text;color:transparent}
+h3{font-size:20px;margin:36px 0 8px;color:#5ff3e6;text-shadow:0 0 12px #00e5d455}
+p,li{margin:8px 0}
+.sub{color:var(--mute)}header .sub{color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
+nav a{font:600 13px system-ui,sans-serif;padding:6px 14px;border:1px solid #ffffff66;border-radius:99px;color:#fff;text-decoration:none;background:#0d061855}
+nav a:hover{background:#fff;color:#c2188f}
+.box{background:var(--card);border:1px solid var(--acc);box-shadow:0 0 18px #ff3d9a33;border-radius:10px;padding:14px 18px;margin:16px 0}
+.chk{background:var(--chk);border-left:4px solid var(--chkb);border-radius:6px;padding:10px 16px;margin:16px 0}
+.warn{background:var(--warn);border-left:4px solid var(--warnb);border-radius:6px;padding:10px 16px;margin:16px 0}
+.chk b,.warn b{font:700 12px system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.pw{position:relative;margin:14px 0}
+pre{background:var(--code);color:var(--codeink);border:1px solid #00e5d44d;box-shadow:0 0 18px #00e5d41a;border-radius:8px;padding:14px 16px;margin:0;overflow-x:auto;font:13px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word}
+.cp{position:absolute;top:8px;right:8px;font:600 12px system-ui,sans-serif;background:#ff3d9a33;color:#ffd6ec;border:1px solid #ff3d9a;border-radius:6px;padding:4px 10px;cursor:pointer}
+.cp:hover{background:#ffffff38}
+code{font:.88em ui-monospace,Menlo,Consolas,monospace;color:#ffb347;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1px 5px}
+.pw pre code{background:none;border:0;padding:0;color:inherit}
+.tag{font:600 12px system-ui,sans-serif;color:var(--mute);margin-top:18px;text-transform:uppercase;letter-spacing:.08em}
+a{color:#5ff3e6}header::after{content:"";position:absolute;right:-40px;bottom:-60px;width:220px;height:220px;border-radius:50%;background:linear-gradient(#fff3b0,#ffb347 50%,#ff3d9a);opacity:.55}header>*{position:relative;z-index:1}li::marker{color:#ff3d9a}footer{margin:64px 0 40px;color:var(--mute);font:13px system-ui,sans-serif;border-top:1px solid var(--line);padding-top:18px}
+li input{margin-right:8px}
+ul.c{list-style:none;padding:0}
+</style>
+</head>
+<body>
+<div class="w">
+<header>
+<div class="k">Playbook</div>
+<h1>Build a Scroll-Scrubbed Luxury Villa Website</h1>
+<p class="sub">A step-by-step guide for a Windows or Mac laptop. Each step tells you exactly what to type or paste and which tool to open. Follow the steps in order, and do not skip a Check.</p>
+<nav>
+<a href="#start">Before you start</a><a href="#p1">1 · Tools</a><a href="#p2">2 · Video in Flow</a><a href="#p3">3 · Project</a><a href="#p4">4 · Build in Antigravity</a><a href="#s15">Deploy</a><a href="#final">Checklist</a>
+</nav>
+</header>
+
+<h2 id="tools">The two AI tools used in this guide</h2>
+<div class="box"><ol><li><b>Google Flow</b> (flow.google.com) = the movie maker. You type a description of a room, and Google Flow creates a short video clip (.mp4).</li><li><b>Google Antigravity</b> (antigravity.google) = the website builder. This is the coding app where you open your <code>villa-scroll</code> folder, paste prompts into the Agent / Chat box, and let it write and edit your website files. If you use a different AI coding editor (like Cursor or VS Code with an AI agent), open your <code>villa-scroll</code> folder there and paste the same prompts into its chat box.</li></ol></div>
+<h2 id="start">Before you start</h2>
+<div class="box">
+<p>Check these things yourself:</p>
+<ul>
+<li>In Step 10, if you want to remove the scroll listener individually instead of relying on <code>lenis.destroy()</code> alone, check the Lenis documentation for the exact method name before pasting.</li>
+
+
+<li><b>Note on <code>'use client'</code>:</b> Step 8 puts it on line 1 of <code>components/VillaScroll.tsx</code>, and Step 14 puts it on line 1 of <code>components/SiteHeader.tsx</code>. Both are intentional, because both files use client hooks or browser APIs.</li>
+</ul>
+</div>
+
+<h3>Words you need to know</h3>
+<ul>
+<li><b>Terminal:</b> a window where you type commands. On a Mac, open the app called Terminal. On Windows, install Git (Part 1), then open Git Bash from the Start menu.</li>
+<li><b>Command:</b> a line you type in the Terminal, then press Enter.</li>
+<li><b>Prompt:</b> text you paste into the Google Flow or Google Antigravity chat box, then press Enter.</li>
+<li><b>Folder path:</b> the location of a folder on your computer.</li>
+<li><b>Ctrl+C</b> (Mac: Control+C): stops a running command.</li>
+</ul>
+
+<h3>Things you must change before pasting</h3>
+<ol>
+<li>Your name and email in Step 6.</li>
+<li><code>450</code> in Step 8 (use the frame count that Step 7 prints).</li>
+<li><code>[YOUR BRAND NAME]</code> in Step 11.</li>
+<li>In Step 12, replace <code>LIVING_SECONDS</code>, <code>KITCHEN_SECONDS</code>, <code>BEDROOM_SECONDS</code> and <code>GARDEN_SECONDS</code> with plain numbers (for example 4, 9, 15, 22): the second each room begins in <code>house.mp4</code>.</li>
+</ol>
+
+<h3>Rules for the Google Antigravity chat box</h3>
+<ul>
+<li>Paste one prompt at a time. Test the result in your browser before you paste the next one.</li>
+<li>If Google Antigravity shows an error (or if your browser console shows an error), paste the error into the chat box and type: <code>Fix only this error. Change nothing else.</code></li>
+<li>Save your work after each step with a Git commit. If something breaks, undo the last commit with <code>git reset --hard HEAD~1</code></li>
+</ul>
+
+<div class="warn"><b>Memory and phone testing</b>
+<p>Around ±30 frames at 960×540 is about 61 bitmaps × ~2 MB, an estimated ~120 MB of decoded bitmap memory (not a measured guarantee). Check actual memory with Safari Web Inspector or Chrome’s Task Manager (Shift+Esc on Windows). If an iPhone tab crashes during testing, change <code>WINDOW</code> from 30 to 15 and retest.</p></div>
+
+<h3>If you get stuck</h3>
+<ul>
+<li>If a command says “No such file or directory,” type <code>pwd</code> to see which folder you are in.</li>
+<li>If a website does not update, make sure all files in Google Antigravity are saved and refresh the browser page.</li>
+</ul>
+
+<h2 id="p1">Part 1: Install the tools <span class="sub">(one time only — ask a grown-up if needed)</span></h2>
+<h3>Step 0A: Install Node.js</h3>
+<p>Go to nodejs.org, download the LTS version (labeled “Recommended for most users”), and run the installer.</p>
+<h3>Step 0B: Install Git</h3>
+<p>Go to git-scm.com, download Git, and run the installer with the default choices.</p>
+<h3>Step 0C: Install FFmpeg</h3>
+<p>Go to ffmpeg.org/download.html and follow the instructions for your computer. Install it so that typing <code>ffmpeg</code> in a Terminal works.</p>
+<h3>Step 0D: Install Google Antigravity</h3>
+<p>Go to antigravity.google and download Google Antigravity for Mac or Windows. Run the installer and sign in with a Google Account.</p>
+<div class="chk"><b>Check: confirm Terminal tools work</b>
+<p>Open Terminal (Mac) or Git Bash (Windows) and paste each line, one at a time. Each should print a version number. If you see “command not found,” reinstall that tool, then close and reopen Terminal.</p></div>
+<div class="pw"><pre>node -v
+npm -v
+git --version
+ffmpeg -version</pre></div>
+
+<h2 id="p2">Part 2: Make the video in Google Flow</h2>
+<h3>Step 0E: Make your project folders</h3>
+<div class="pw"><pre>cd ~/Desktop
+mkdir villa-project
+cd villa-project
+mkdir villa-media
+cd villa-media</pre></div>
+<p class="sub">If <code>cd ~/Desktop</code> errors on Windows, open the Desktop folder in File Explorer, right-click an empty space, choose Open Git Bash here, and continue from <code>mkdir villa-project</code>.</p>
+<div class="chk"><b>Check:</b> your Terminal path ends in <code>villa-media</code> (check with <code>pwd</code>).</div>
+
+<h3>Step 1: Clip 1 (exterior to entrance)</h3>
+<p>Each clip should be 16:9, about 5 to 10 seconds, with no text or people. Option A (real camera): record a smooth walk from outside a house to the front door. Option B (Google Flow): open flow.google.com in Chrome or Edge, start a new project, set the aspect ratio to 16:9, paste this prompt into the prompt box at the bottom, and generate:</p>
+<div class="pw"><pre>Generate a cinematic FPV walkthrough approaching a modern luxury villa during
+golden hour. The camera smoothly moves toward the entrance and enters through the
+front door into a double-height foyer. Keep architecture, materials, and
+lighting consistent. Ultra realistic, no people, no text, no captions, no
+subtitles, no logos, no watermarks, and no audio. 16:9 aspect ratio.</pre></div>
+<p>Download the video and save it as <code>scene1.mp4</code> inside your <code>villa-media</code> folder.</p>
+
+<h3>Step 2: Clip 2 (living room to kitchen)</h3>
+<p>In Google Flow (flow.google.com), set the last frame of Clip 1 as your starting frame if available, paste this prompt, and generate. Download and save as <code>scene2.mp4</code> inside <code>villa-media</code>.</p>
+<div class="pw"><pre>Starting from the provided frame inside the same luxury villa, continue the
+smooth camera glide from the entrance/foyer through the living room into the
+kitchen. Keep identical floor, wall, and lighting style with natural furniture
+and finishes. No cuts, no people, no text, no captions, no subtitles, no logos,
+no watermarks, and no audio. 16:9 aspect ratio.</pre></div>
+
+<h3>Step 3: Clip 3 (dining to bedroom and bath)</h3>
+<p>In Google Flow (flow.google.com), set the last frame of Clip 2 as your starting frame if available, paste this prompt, and generate. Download and save as <code>scene3.mp4</code> inside <code>villa-media</code>.</p>
+<div class="pw"><pre>Starting from the provided frame in the same luxury villa, continue smoothly
+into the dining area, master bedroom, and luxury bathroom with warm golden-hour
+and architectural lighting. Keep smooth, continuous camera motion and identical
+interior design language. No people, no text, no captions, no subtitles, no
+logos, no watermarks, and no audio. 16:9 aspect ratio.</pre></div>
+
+<h3>Step 4: Clip 4 (garden and sunset reveal)</h3>
+<p>In Google Flow (flow.google.com), set the last frame of Clip 3 as your starting frame if available, paste this prompt, and generate. Download and save as <code>scene4.mp4</code> inside <code>villa-media</code>.</p>
+<div class="pw"><pre>Starting from the provided frame of the same luxury villa, continue out into a
+landscaped garden with outdoor seating and a pool, then pull back smoothly to
+reveal the complete villa exterior at dusk/sunset. No people, no text, no
+captions, no subtitles, no logos, no watermarks, and no audio. 16:9 aspect
+ratio.</pre></div>
+<div class="chk"><b>Check:</b> <code>scene1.mp4</code> to <code>scene4.mp4</code> are all inside <code>villa-media</code>.</div>
+
+<h3>Step 5: Combine the clips into house.mp4</h3>
+<p>Make sure <code>pwd</code> ends in <code>villa-media</code>, then paste these one at a time (<code>-pix_fmt yuv420p</code> helps playback on iPhones and browsers).</p>
+<div class="pw"><pre>ffmpeg -i scene1.mp4 -vf "scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,fps=15" -c:v libx264 -crf 20 -preset medium -pix_fmt yuv420p -an norm1.mp4
+ffmpeg -i scene2.mp4 -vf "scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,fps=15" -c:v libx264 -crf 20 -preset medium -pix_fmt yuv420p -an norm2.mp4
+ffmpeg -i scene3.mp4 -vf "scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,fps=15" -c:v libx264 -crf 20 -preset medium -pix_fmt yuv420p -an norm3.mp4
+ffmpeg -i scene4.mp4 -vf "scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,fps=15" -c:v libx264 -crf 20 -preset medium -pix_fmt yuv420p -an norm4.mp4</pre></div>
+<p>Create the list file, then merge:</p>
+<div class="pw"><pre>cat &gt; inputs.txt &lt;&lt; 'EOF'
+file 'norm1.mp4'
+file 'norm2.mp4'
+file 'norm3.mp4'
+file 'norm4.mp4'
+EOF
+
+ffmpeg -f concat -safe 0 -i inputs.txt -c:v copy house.mp4</pre></div>
+<div class="chk"><b>Check:</b> <code>house.mp4</code> exists and plays with sound off. If ffmpeg says a file is missing, check the file names in <code>villa-media</code>.</div>
+
+<h2 id="p3">Part 3: Make the website project</h2>
+<h3>Step 6: Create the project</h3>
+<p>Replace the name and email with your own, then paste:</p>
+<div class="pw"><pre>git config --global user.name "Your Real Name"
+git config --global user.email "your.real.email@example.com"</pre></div>
+<p>Go up to <code>villa-project</code> and create the app. If it asks other questions, press Enter for the default.</p>
+<div class="pw"><pre>cd ..
+npx create-next-app@latest villa-scroll --typescript --eslint --tailwind --app --no-src-dir --import-alias "@/*"</pre></div>
+<div class="pw"><pre>cd villa-scroll
+npm install gsap lenis
+git add . &amp;&amp; git commit -m "Step 6: Project setup"</pre></div>
+<div class="chk"><b>Check:</b> run <code>npm run dev</code> and open http://localhost:3000. You should see the default Next.js page. Press Ctrl+C to stop.</div>
+
+<h3>Step 7: Make the frames</h3>
+<p>Make sure <code>pwd</code> ends in <code>villa-scroll</code>.</p>
+<div class="pw"><pre>mkdir -p public/frames
+ffmpeg -i ../villa-media/house.mp4 -vf "fps=15,scale=960:-2" -q:v 8 public/frames/frame_%04d.jpg
+
+ls public/frames | wc -l
+du -sh public/frames
+
+git add . &amp;&amp; git commit -m "Step 7: Frames"</pre></div>
+<div class="chk"><b>Check:</b> the first number is your frame count. Write it down for Step 8. If the folder is over 100 MB, read Step 15 before you upload anything.</div>
+
+<h2 id="p4">Part 4: Build with Google Antigravity</h2>
+<p>Open Google Antigravity, click Open Folder, and choose your <code>villa-scroll</code> folder (inside Desktop/villa-project/villa-scroll). Open the Agent / Chat box. Paste each prompt below one at a time, press Enter, and wait for Google Antigravity to finish editing the files. After each step, run <code>npm run dev</code> in Terminal, open http://localhost:3000, and check.</p>
+
+<h3>Step 8: Frame viewer with loading screen</h3>
+<p class="sub">Before pasting into Google Antigravity: change 450 to your frame count from Step 7.</p>
+<div class="pw"><pre>I am building a Next.js website in this project (App Router, TypeScript, Tailwind). Make these changes and change nothing else.
+
+1. Create the file components/VillaScroll.tsx.
+- The first line must be: 'use client'
+- Export a default function VillaScroll().
+- Constants at the top of the file:
+  const TOTAL_FRAMES = 450;
+  const PRELOAD_FRAMES = 90;
+  const WINDOW = 30;
+- Frame URL for index i (i starts at 0): "/frames/frame_" followed by (i + 1) padded to 4 digits, followed by ".jpg". Index 0 is /frames/frame_0001.jpg.
+- State: reduced (default false), loadPercent (default 0), ready (default false).
+- Refs: containerRef, canvasRef, bitmaps (a Map from number to ImageBitmap), currentIndex (default 0), drawnIndex (default -1), loadingRef (boolean ref, default false).
+- getBitmap(idx): inside try/catch, fetch the frame URL for index idx, read res.blob(), create an ImageBitmap with createImageBitmap(blob). If Math.abs(idx - currentIndex.current) &gt; WINDOW, call bmp.close() and return null. Otherwise store bmp in bitmaps.current.set(idx, bmp) and return bmp (or return null in catch).
+- One useEffect runs on mount. It has a local cancelled flag that the cleanup sets to true, and every loop checks it.
+  a. Check window.matchMedia("(prefers-reduced-motion: reduce)").matches. If true, call setReduced(true) and stop.
+  b. Otherwise, create a ResizeObserver inside this effect (after the reduced check) observing containerRef.current (if containerRef.current exists) whose callback calls drawFrame(true), and disconnect it in cleanup.
+  c. Warm the browser cache: loop idx from 0 to TOTAL_FRAMES - 1 (stopping if cancelled). For each idx, await fetch(url), then await the response's blob() and throw it away. Every 10 frames (or at the last frame), update loadPercent. When idx + 1 reaches PRELOAD_FRAMES (or TOTAL_FRAMES if smaller), set ready to true and run: await getBitmap(0); drawFrame(true);
+  d. Cleanup: set cancelled to true, disconnect the ResizeObserver, close every ImageBitmap in bitmaps.current and clear bitmaps.current.
+- Window loader helper loadWindowBitmaps(): if loadingRef.current is true, return. Set loadingRef.current = true. In a try/finally block, loop over indices within WINDOW of currentIndex.current (from Math.max(0, currentIndex.current - WINDOW) to Math.min(TOTAL_FRAMES - 1, currentIndex.current + WINDOW)). For each index k that is not in bitmaps.current (stopping if cancelled), await getBitmap(k) one at a time, and if a bitmap was stored for k, call drawFrame(false). In finally, set loadingRef.current = false.
+- drawFrame(force): if not forced and currentIndex.current equals drawnIndex.current, do nothing. Otherwise:
+  - Set canvas width to container clientWidth times dpr (where dpr = Math.min(window.devicePixelRatio || 1, 2)), and height to container clientHeight times dpr. If width or height is 0, return.
+  - Fill the whole canvas with black.
+  - Find the bitmap for currentIndex.current in bitmaps.current. If it is not there, find the nearest index that has a bitmap in bitmaps.current. If no bitmap is in the map yet, return.
+  - Letterbox: scale = Math.min(canvasWidth / bitmap.width, canvasHeight / bitmap.height). Draw it centered at bitmap.width * scale and bitmap.height * scale. Never stretch it.
+  - Set drawnIndex.current to currentIndex.current.
+  - After drawing: close and delete every entry in bitmaps.current whose key k satisfies Math.abs(k - currentIndex.current) &gt; WINDOW. Then call loadWindowBitmaps().
+- Render: if reduced is true, return null. Otherwise return:
+  &lt;section className="motion-reduce:hidden relative" style={{ height: "400vh" }}&gt;
+    &lt;div ref={containerRef} className="sticky top-0 h-dvh w-full overflow-hidden bg-black"&gt;
+      &lt;canvas ref={canvasRef} aria-hidden="true" className="block h-full w-full" /&gt;
+      {!ready &amp;&amp; (a centered white overlay that shows "Loading " followed by loadPercent and "%")}
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+2. Replace the entire contents of app/page.tsx with:
+
+import VillaScroll from "@/components/VillaScroll";
+
+export default function Home() {
+  return (
+    &lt;main&gt;
+      &lt;img src="/frames/frame_0001.jpg" alt="Luxury villa walkthrough" className="hidden w-full motion-reduce:block" /&gt;
+      &lt;VillaScroll /&gt;
+    &lt;/main&gt;
+  );
+}
+
+3. Do not add any scroll animation yet. The frame stays at index 0.</pre></div>
+<div class="chk"><b>Check</b>
+<ul><li>The page shows “Loading 12%” (and other percentages), then the first frame appears without scrolling.</li>
+<li>The page is tall, so you can scroll, but the picture does not change yet.</li>
+<li>If it stays on Loading 100% and black, open the browser console (F12 or Cmd+Option+I), copy the red error, and paste it into Google Antigravity with: “Fix only this error. Change nothing else.”</li></ul>
+<p>Then run <code>git add . &amp;&amp; git commit -m "Step 8: Frame viewer"</code></p></div>
+
+<h3>Step 9: Scroll controls the frames</h3>
+<p class="sub">Paste into Google Antigravity:</p>
+<div class="pw"><pre>Update components/VillaScroll.tsx only. Change nothing else.
+
+1. At the top of the file, add:
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+gsap.registerPlugin(ScrollTrigger);
+
+2. Add a sectionRef and attach it to the &lt;section&gt;. Also add a stRef (ref holding ScrollTrigger | null), a queuedRef (boolean ref, default false), and a rafRef (ref holding number | null, default null).
+
+3. Define scheduleDraw: if queuedRef.current is true, return. Set queuedRef.current = true. Store the requestAnimationFrame ID in rafRef.current:
+rafRef.current = requestAnimationFrame(() =&gt; {
+  rafRef.current = null;
+  queuedRef.current = false;
+  drawFrame(false);
+});
+
+4. In a new useEffect, first check window.matchMedia("(prefers-reduced-motion: reduce)").matches. If true, return.
+Otherwise create a ScrollTrigger:
+const st = ScrollTrigger.create({
+  trigger: sectionRef.current,
+  start: "top top",
+  end: "bottom bottom",
+  onUpdate: (self) =&gt; {
+    const idx = Math.min(TOTAL_FRAMES - 1, Math.max(0, Math.floor((self.progress + 1e-9) * (TOTAL_FRAMES - 1))));
+    if (idx !== currentIndex.current) {
+      currentIndex.current = idx;
+      scheduleDraw();
+    }
+  },
+});
+stRef.current = st;
+Do NOT add a scrub option.
+
+5. In cleanup, call stRef.current?.kill(); stRef.current = null; and if rafRef.current !== null, call cancelAnimationFrame(rafRef.current); rafRef.current = null;.</pre></div>
+<div class="chk"><b>Check:</b> scrolling down moves frames forward, stopping holds the frame, scrolling up moves backward. Then <code>git add . &amp;&amp; git commit -m "Step 9: Scroll scrubbing"</code></div>
+
+<h3>Step 10: Smooth scrolling with Lenis</h3>
+<p class="sub">Before pasting into Google Antigravity: if you want to remove the scroll listener individually instead of relying on <code>lenis.destroy()</code> alone, paste the relevant method from the Lenis documentation into the Google Antigravity chat. Otherwise, use <code>lenis.destroy()</code> in cleanup. Then paste into Google Antigravity:</p>
+<div class="pw"><pre>Update components/VillaScroll.tsx only. Change nothing else.
+
+Add a lenisRef (ref holding Lenis | null) and a NEW useEffect (do not change the Step 9 effect). It must skip everything if window.matchMedia("(prefers-reduced-motion: reduce)").matches is true.
+1. Import Lenis with: import Lenis from "lenis";
+2. Create: const lenis = new Lenis({ autoRaf: false });
+3. Store lenis in lenisRef.current = lenis.
+4. Create const tick = (time: number) =&gt; { lenis.raf(time * 1000); };
+5. gsap.ticker.add(tick);
+6. gsap.ticker.lagSmoothing(0);
+7. const onLenisScroll = () =&gt; ScrollTrigger.update();
+   Attach onLenisScroll to lenis's scroll event.
+8. ScrollTrigger.refresh();
+9. Cleanup: gsap.ticker.remove(tick); lenis.destroy(); lenisRef.current = null;</pre></div>
+<div class="chk"><b>Check:</b> scrolling feels smoother. Switch tabs for 5 seconds and come back: the frame must not jump. Then <code>git add . &amp;&amp; git commit -m "Step 10: Lenis smooth scroll"</code></div>
+
+<h3>Step 11: Header, page title, screen-reader text</h3>
+<p class="sub">Before pasting into Google Antigravity: replace [YOUR BRAND NAME] with your name for the property. Then paste into Google Antigravity:</p>
+<div class="pw"><pre>Make these changes and change nothing else.
+
+1. Edit app/layout.tsx. Add this at the top if it is not there: import type { Metadata } from "next";
+Replace the metadata object with:
+export const metadata: Metadata = {
+  title: "[YOUR BRAND NAME] | Luxury Villa Walkthrough",
+  description: "A scroll-through walkthrough of a luxury villa.",
+};
+Keep the rest of the file unchanged.
+
+2. Create components/SiteHeader.tsx with a default export function SiteHeader().
+- Outer wrapper: className "pointer-events-none fixed inset-x-0 top-0 z-50 flex items-center justify-between px-6 py-4"
+- Left: the text "[YOUR BRAND NAME]" in a simple wordmark style.
+- Bottom center: a fixed element with className "pointer-events-none fixed bottom-6 left-1/2 -translate-x-1/2 text-xs text-white" containing the text "Scroll".
+- Do not add placeholder links that do not go anywhere.
+
+3. Edit app/page.tsx: import SiteHeader and place &lt;SiteHeader /&gt; as the first child inside &lt;main&gt;.
+
+4. In app/page.tsx, inside &lt;main&gt;, add:
+&lt;p className="sr-only"&gt;Scroll to walk through a luxury villa from the entrance to the garden at sunset.&lt;/p&gt;</pre></div>
+<div class="chk"><b>Check:</b> your name shows top left, “Scroll” shows bottom center, the tab shows your title. Then <code>git add . &amp;&amp; git commit -m "Step 11: Header and metadata"</code></div>
+
+<h3>Step 12: Room cards</h3>
+<p class="sub">Before pasting into Google Antigravity: replace the four <code>_SECONDS</code> values with plain numbers, each larger than the last and less than the video length. Keep 0 for Entrance. The <code>15</code> in the formula matches <code>fps=15</code> in Step 7; change both or neither.</p>
+<div class="pw"><pre>Update components/VillaScroll.tsx only. Change nothing else.
+
+1. Near the top of components/VillaScroll.tsx, define:
+const ROOM_STARTS_SEC = [0, LIVING_SECONDS, KITCHEN_SECONDS, BEDROOM_SECONDS, GARDEN_SECONDS];
+const ROOM_NAMES = ["Entrance", "Living Room", "Kitchen", "Master Bedroom &amp; Bath", "Garden &amp; Sunset Reveal"];
+
+2. Write a helper function roomProgress(i: number) that returns startP for room i:
+- Let startSec = ROOM_STARTS_SEC[i] ?? 0;
+- Return Math.min(1, Math.max(0, (startSec * 15) / Math.max(1, TOTAL_FRAMES - 1)));
+- Also write roomEndProgress(i: number): if i &lt; ROOM_STARTS_SEC.length - 1, return Math.max(roomProgress(i), roomProgress(i + 1)); otherwise return Math.max(roomProgress(i), 1).
+
+3. There must be exactly one sticky div (&lt;div ref={containerRef} className="sticky top-0 h-dvh w-full overflow-hidden bg-black"&gt;). Render the five room cards inside this sticky div of the non-reduced return so they disappear when reduced motion is on.
+- Each card is a div with className "pointer-events-none fixed bottom-6 left-6 z-30 rounded-md bg-black/40 px-4 py-3 text-white md:backdrop-blur-md", style={{ opacity: 0 }}, and contains the room name. Keep a ref for each card.
+
+4. Write a function updateCards(p: number):
+- For each room index i from 0 to 4:
+  - Let startP = roomProgress(i);
+  - Let endP = roomEndProgress(i);
+  - Let cardEl = cardRefs.current[i];
+  - If !cardEl, continue.
+  - If p &lt; startP or p &gt;= endP or endP &lt;= startP, set cardEl.style.opacity = "0".
+  - Otherwise, let span = endP - startP; let fade = Math.min(0.03, span * 0.25);
+    let op = Math.min(1, (p - startP) / fade, (endP - p) / fade);
+    set cardEl.style.opacity = String(Math.min(1, Math.max(0, op))).
+
+5. Add a separate ScrollTrigger named roomSt inside a new useEffect:
+- Before creating roomSt, check window.matchMedia("(prefers-reduced-motion: reduce)").matches. If true, return. Also return if sectionRef.current is null.
+- Create roomSt with trigger: sectionRef.current, start: "top top", and end: "bottom bottom".
+- In its onUpdate(self), call updateCards(self.progress).
+- Immediately after creating roomSt, call updateCards(roomSt.progress).
+- Kill roomSt on unmount.</pre></div>
+<div class="chk"><b>Check:</b> open <code>components/VillaScroll.tsx</code> in Google Antigravity and search for “_SECONDS”. If it finds any, put plain numbers in their place and save. Cards fade in and out as you scroll, the first card shows on load, and each card matches the room on screen. Then <code>git add . &amp;&amp; git commit -m "Step 12: Room cards"</code></div>
+
+<h3>Step 13: Room navigation buttons</h3>
+<p class="sub">Paste into Google Antigravity:</p>
+<div class="pw"><pre>Update components/VillaScroll.tsx only. Change nothing else.
+
+1. Reuse stRef and lenisRef already in VillaScroll.tsx. Also keep the active room index in a ref (activeRoomRef, default 0) and use state activeRoom (number, default 0) only for rendering.
+2. Put the fixed right-side navigation inside the SAME single sticky div as the Step 12 room cards (do not create a second sticky div), so it disappears when reduced motion is on.
+- Wrapper className: "fixed right-4 top-1/2 z-40 flex -translate-y-1/2 flex-col gap-3".
+- It has five buttons, one per room name from Step 12, in the same order.
+3. In the Step 12 roomSt trigger's onUpdate (or a helper called there), if window.matchMedia("(prefers-reduced-motion: reduce)").matches is true or sectionRef.current is null, do nothing; otherwise compute newIdx for self.progress. Only when newIdx !== activeRoomRef.current, set activeRoomRef.current = newIdx and call setActiveRoom(newIdx).
+4. Active button has className "text-sm font-semibold text-white". Inactive buttons have className "text-xs text-white/60 hover:text-white/90".
+5. When a button at index i is clicked:
+- If window.matchMedia("(prefers-reduced-motion: reduce)").matches is true or !sectionRef.current, return.
+- targetProgress = roomProgress(i);
+- const st = stRef.current;
+- If !st, return.
+- targetY = st.start + (st.end - st.start) * targetProgress;
+- If lenisRef.current exists, call lenisRef.current.scrollTo(targetY).
+- Otherwise call window.scrollTo({ top: targetY, behavior: "smooth" }).</pre></div>
+<div class="chk"><b>Check:</b> each button jumps to the right room and the matching button is highlighted. Then <code>git add . &amp;&amp; git commit -m "Step 13: Room navigation"</code></div>
+
+<h3>Step 14: Light visual polish</h3>
+<p class="sub">Paste into Google Antigravity:</p>
+<div class="pw"><pre>Make these changes and change nothing else.
+
+1. In components/SiteHeader.tsx:
+- The very first line of components/SiteHeader.tsx must be:
+'use client'
+- Keep a boolean state scrolled (default false). It becomes true when window.scrollY &gt; 40 and false otherwise. Update setScrolled only when the next boolean differs from scrolled.
+- Keep the outer header classes "pointer-events-none fixed inset-x-0 top-0 z-50 flex items-center justify-between px-6 py-4 transition-colors". When scrolled is true, also include "bg-black/30 md:backdrop-blur-sm".
+- Add the scroll listener in a useEffect and remove it on unmount.
+
+2. In app/page.tsx, inside &lt;main&gt;, add a vignette layer:
+&lt;div className="pointer-events-none fixed inset-0 z-10" style={{ background: "radial-gradient(ellipse at center, transparent 60%, rgba(0,0,0,0.45) 100%)" }} /&gt;
+
+3. In app/page.tsx, inside &lt;main&gt;, add a static grain layer:
+&lt;div className="pointer-events-none fixed inset-0 z-[11] opacity-[0.06]" style={{ backgroundImage: "url(\"data:image/svg+xml;utf8,&lt;svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'&gt;&lt;filter id='n'&gt;&lt;feTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/&gt;&lt;/filter&gt;&lt;rect width='100%' height='100%' filter='url(%23n)'/&gt;&lt;/svg&gt;\")" }} /&gt;
+This must NOT be animated.
+
+4. Do NOT add a custom cursor or mouse parallax.</pre></div>
+<div class="chk"><b>Check:</b> the header gets a dark background once you scroll, and the screen edges look slightly darker. Then <code>git add . &amp;&amp; git commit -m "Step 14: Polish"</code></div>
+
+<h3 id="s15">Step 15: Test, then put it online</h3>
+<p>Test a real production build; <code>npm run dev</code> is slower. Stop any running server, then:</p>
+<div class="pw"><pre>npm run build
+npm start -- -H 0.0.0.0</pre></div>
+<p>Open http://localhost:3000 and scroll the whole site. To test on your phone (same Wi-Fi as the laptop):</p>
+<ol>
+<li>Find your laptop’s address. Windows: <code>ipconfig</code>, then “IPv4 Address” under Wi-Fi. Mac: <code>ipconfig getifaddr en0</code> (if blank, check System Settings → Wi-Fi).</li>
+<li>On your phone, open <code>http://YOUR-IP-ADDRESS:3000</code>.</li>
+<li>If Windows asks about Node.js and the firewall, click Allow, or the phone will time out.</li>
+<li>Scroll slowly. Room cards and frames should appear and nothing should jump.</li>
+</ol>
+<p>Press Ctrl+C to stop, then check the frame folder size:</p>
+<div class="pw"><pre>du -sh public/frames</pre></div>
+<h3>Deploy (optional — ask a grown-up if you need help creating accounts)</h3>
+<ol>
+<li>Make a free account at github.com and create a repository named <code>villa-scroll</code> with no README.</li>
+<li>Inside <code>villa-scroll</code>, paste these (replace YOUR-USERNAME) and follow the sign-in prompts:
+<div class="pw"><pre>git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/villa-scroll.git
+git push -u origin main</pre></div></li>
+<li>Go to vercel.com, sign in with GitHub, choose Add New → Project, select <code>villa-scroll</code>, and click Deploy.</li>
+</ol>
+<div class="warn"><b>Important</b>
+<p>GitHub rejects any single file over 100 MB. Vercel’s free limits may differ from what you expect, so check vercel.com before you deploy. If your frames folder is large, stop and ask for a hosting option before going further.</p></div>
+
+<h2 id="final">Final checklist</h2>
+<ul class="c">
+<li><label><input type="checkbox">Node, npm, Git and FFmpeg all print version numbers.</label></li>
+<li><label><input type="checkbox">Google Antigravity is installed and signed in.</label></li>
+<li><label><input type="checkbox"><code>scene1.mp4</code> to <code>scene4.mp4</code> exist, and <code>house.mp4</code> plays.</label></li>
+<li><label><input type="checkbox">The Step 7 frame count is recorded.</label></li>
+<li><label><input type="checkbox">Your name and email are set in Git.</label></li>
+<li><label><input type="checkbox">Each step from 8 to 14 has been checked and committed.</label></li>
+<li><label><input type="checkbox"><code>npm run build</code> finishes with no errors.</label></li>
+<li><label><input type="checkbox">The site works on your laptop and on your phone.</label></li>
+<li><label><input type="checkbox">Reduced motion (in your computer’s accessibility settings) shows only one still image and no scroll area.</label></li>
+</ul>
+<footer>Playbook: Scroll-Scrubbed Luxury Villa Website.</footer>
+</div>
+<script>
+document.querySelectorAll('.pw').forEach(function(w){
+  var b=document.createElement('button');b.className='cp';b.type='button';b.textContent='Copy';
+  b.onclick=function(){
+    var t=w.querySelector('pre').innerText;
+    function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)}
+    function fb(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){b.textContent='Select text'}document.body.removeChild(a)}
+    try{navigator.clipboard.writeText(t).then(ok,fb)}catch(e){fb()}
+  };
+  w.appendChild(b);
+});
+</script>
+</body>
+</html>
