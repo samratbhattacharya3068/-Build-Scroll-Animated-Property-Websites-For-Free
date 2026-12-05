@@ -32,7 +32,7 @@ pre{background:var(--code);color:var(--codeink);border:1px solid #00e5d44d;box-s
 code{font:.88em ui-monospace,Menlo,Consolas,monospace;color:#ffb347;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1px 5px}
 .pw pre code{background:none;border:0;padding:0;color:inherit}
 .tag{font:600 12px system-ui,sans-serif;color:var(--mute);margin-top:18px;text-transform:uppercase;letter-spacing:.08em}
-a{color:#5ff3e6}header::after{content:"";position:absolute;right:-40px;bottom:-60px;width:220px;height:220px;border-radius:50%;background:linear-gradient(#fff3b0,#ffb347 50%,#ff3d9a);opacity:.55}header>*{position:relative;z-index:1}li::marker{color:#ff3d9a}footer{margin:64px 0 40px;color:var(--mute);font:13px system-ui,sans-serif;border-top:1px solid var(--line);padding-top:18px}
+header{padding-bottom:96px}header>.sk{position:absolute;right:0;bottom:0;width:min(78%,440px);height:auto;z-index:1;pointer-events:none}#prog{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,#00e5d4,#ff3d9a,#ffb347);z-index:60;box-shadow:0 0 10px #ff3d9a}.rooms{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:12px -20px 0;padding:6px 20px 14px;-webkit-overflow-scrolling:touch}.room{flex:0 0 156px;scroll-snap-align:start;border-radius:14px;padding:14px;color:#fff;min-height:132px;display:flex;flex-direction:column;font-weight:700;box-shadow:0 6px 20px #0006;line-height:1.25}.room i{font-style:normal;font-size:36px;margin-bottom:auto}.room small{font-weight:400;opacity:.9;font-size:12px;margin-top:4px}.r1{background:linear-gradient(160deg,#ff9a3c,#ff3d9a)}.r2{background:linear-gradient(160deg,#ff3d9a,#7b2ff7)}.r3{background:linear-gradient(160deg,#00b8d4,#2b5fff)}.r4{background:linear-gradient(160deg,#7b2ff7,#2b1a8a)}.r5{background:linear-gradient(160deg,#ffb347,#ff3d9a 60%,#5a1fa8)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:6px}.stats div{background:var(--card);border:1px solid var(--line);border-radius:10px;text-align:center;padding:10px 4px;font-size:12px;color:var(--mute)}.stats b{display:block;font-size:24px;color:#5ff3e6}.chk b::before{content:"✅ "}.warn b::before{content:"⚠️ "}pre{padding-top:40px}pre.col{max-height:230px;overflow:hidden}.xp{display:block;width:100%;margin-top:6px;padding:10px;font:600 13px system-ui,sans-serif;color:#5ff3e6;background:transparent;border:1px dashed #00e5d466;border-radius:8px;cursor:pointer}.sn{display:inline-block;margin-right:8px}input[type=checkbox]{width:20px;height:20px;accent-color:#ff3d9a;vertical-align:middle}#done{display:none;margin:16px 0;padding:16px;border-radius:12px;text-align:center;font-weight:700;color:#fff;background:linear-gradient(90deg,#ff3d9a,#ffb347)}#dock{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;justify-content:space-around;background:#0d0618ee;border-top:1px solid var(--acc);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}#dock a{flex:1;text-align:center;font:600 10px system-ui,sans-serif;color:var(--mute);text-decoration:none;padding:2px 0}#dock a span{display:block;font-size:19px}#dock a.on{color:#ff3d9a}@media(min-width:761px){#dock{display:none}}@media(max-width:760px){body{padding-bottom:76px}}@media(max-width:600px){.w{padding:0 16px}h2{font-size:22px}header{padding:30px 18px 96px}pre{font-size:12.5px}.stats{grid-template-columns:repeat(2,1fr)}.rooms{margin:12px -16px 0;padding:6px 16px 14px}ul.c label{display:block;padding:8px 0}.cp{padding:8px 12px}}a{color:#5ff3e6}header::after{content:"";position:absolute;right:-40px;bottom:-60px;width:220px;height:220px;border-radius:50%;background:linear-gradient(#fff3b0,#ffb347 50%,#ff3d9a);opacity:.55}header>*{position:relative;z-index:1}li::marker{color:#ff3d9a}footer{margin:64px 0 40px;color:var(--mute);font:13px system-ui,sans-serif;border-top:1px solid var(--line);padding-top:18px}
 li input{margin-right:8px}
 ul.c{list-style:none;padding:0}
 </style>
@@ -40,7 +40,8 @@ ul.c{list-style:none;padding:0}
 <body>
 <div class="w">
 <header>
-<div class="k">Playbook</div>
+<svg class="sk" viewBox="0 0 400 120" aria-hidden="true"><rect y="100" width="400" height="20" fill="#1a0733"/><ellipse cx="200" cy="108" rx="52" ry="5" fill="#00e5d4" opacity=".85"/><g fill="#1a0733"><rect x="120" y="56" width="160" height="44"/><rect x="170" y="36" width="90" height="22"/><rect x="108" y="52" width="184" height="5"/></g><g fill="#ffd36b"><rect x="135" y="67" width="24" height="18"/><rect x="236" y="67" width="24" height="18"/><rect x="185" y="43" width="34" height="10"/><rect x="186" y="72" width="14" height="28" fill="#ff9a3c"/></g><g stroke="#1a0733" stroke-width="4" fill="none" stroke-linecap="round"><path d="M60 100 Q66 78 64 54"/><path d="M64 54 q-25 -5 -34 12 M64 54 q-10 -22 -32 -14 M64 54 q22 -20 40 -2 M64 54 q22 2 28 22"/><path d="M338 100 Q332 80 334 58"/><path d="M334 58 q-25 -5 -34 12 M334 58 q-10 -22 -32 -14 M334 58 q22 -20 40 -2 M334 58 q22 2 28 22"/></g></svg>
+<div class="k">Playbook · Property walkthrough sites</div>
 <h1>Build a Scroll-Scrubbed Luxury Villa Website</h1>
 <p class="sub">A step-by-step guide for a Windows or Mac laptop. Each step tells you exactly what to type or paste and which tool to open. Follow the steps in order, and do not skip a Check.</p>
 <nav>
@@ -48,6 +49,11 @@ ul.c{list-style:none;padding:0}
 </nav>
 </header>
 
+<h2 id="build">What you’ll build</h2>
+<p>A website where scrolling walks the visitor through a villa, room by room. Swipe through the stops:</p>
+<div class="rooms"><div class="room r1"><i>🚪</i>Entrance<small>Golden hour arrival</small></div><div class="room r2"><i>🛋️</i>Living Room<small>Glide through</small></div><div class="room r3"><i>🍳</i>Kitchen<small>Open and bright</small></div><div class="room r4"><i>🛏️</i>Master Bedroom &amp; Bath<small>Warm light</small></div><div class="room r5"><i>🌅</i>Garden &amp; Sunset<small>The big reveal</small></div></div>
+<div class="stats"><div><b>4</b>AI clips</div><div><b>5</b>rooms</div><div><b>15</b>fps</div><div><b>1</b>scroll</div></div>
+<p class="sub">📱 Reading on your phone? Tap Copy on any command or prompt, and use the bar at the bottom to jump between parts.</p>
 <h2 id="tools">The two AI tools used in this guide</h2>
 <div class="box"><ol><li><b>Google Flow</b> (flow.google.com) = the movie maker. You type a description of a room, and Google Flow creates a short video clip (.mp4).</li><li><b>Google Antigravity</b> (antigravity.google) = the website builder. This is the coding app where you open your <code>villa-scroll</code> folder, paste prompts into the Agent / Chat box, and let it write and edit your website files. If you use a different AI coding editor (like Cursor or VS Code with an AI agent), open your <code>villa-scroll</code> folder there and paste the same prompts into its chat box.</li></ol></div>
 <h2 id="start">Before you start</h2>
@@ -459,6 +465,20 @@ document.querySelectorAll('.pw').forEach(function(w){
   };
   w.appendChild(b);
 });
+</script>
+<script>
+(function(){var d=document;
+var pg=d.createElement('div');pg.id='prog';d.body.appendChild(pg);
+var em={'0A':'🧰','0B':'🧰','0C':'🧰','0D':'🛰️','0E':'📁','1':'🏡','2':'🛋️','3':'🛏️','4':'🌅','5':'🎬','6':'⚙️','7':'🖼️','8':'🧱','9':'🖱️','10':'🧈','11':'🏷️','12':'🪧','13':'🧭','14':'✨','15':'🌍'};
+d.querySelectorAll('h3').forEach(function(h){var m=h.textContent.match(/^Step (\w+):/);if(m&&em[m[1]]){var s=d.createElement('span');s.className='sn';s.textContent=em[m[1]];h.insertBefore(s,h.firstChild)}else if(/^Deploy/.test(h.textContent)){var s2=d.createElement('span');s2.className='sn';s2.textContent='🌍';h.insertBefore(s2,h.firstChild)}});
+var items=[['start','🏠','Start'],['p1','🧰','Tools'],['p2','🎬','Video'],['p3','⚙️','Setup'],['p4','🏗️','Build'],['final','✅','Done']];
+var dk=d.createElement('nav');dk.id='dock';items.forEach(function(it){var a=d.createElement('a');a.href='#'+it[0];a.setAttribute('data-id',it[0]);a.innerHTML='<span>'+it[1]+'</span>'+it[2];dk.appendChild(a)});d.body.appendChild(dk);
+function onS(){var h=d.documentElement,max=h.scrollHeight-innerHeight;pg.style.width=(max>0?Math.min(100,scrollY/max*100):0)+'%';var cur='';items.forEach(function(it){var e=d.getElementById(it[0]);if(e&&e.getBoundingClientRect().top<innerHeight*0.4)cur=it[0]});dk.querySelectorAll('a').forEach(function(a){a.className=a.getAttribute('data-id')===cur?'on':''})}
+addEventListener('scroll',onS,{passive:true});onS();
+d.querySelectorAll('.pw').forEach(function(w){var pre=w.querySelector('pre');if(pre.scrollHeight>300){pre.classList.add('col');var x=d.createElement('button');x.type='button';x.className='xp';x.textContent='Show full prompt ▾';x.onclick=function(){var c=pre.classList.toggle('col');x.textContent=c?'Show full prompt ▾':'Collapse ▴'};w.appendChild(x)}});
+var boxes=d.querySelectorAll('ul.c input'),ul=d.querySelector('ul.c'),dn=d.createElement('div');dn.id='done';dn.textContent='🎉 Your villa walkthrough is ready. Share the link with your first visitor.';ul.parentNode.insertBefore(dn,ul.nextSibling);
+boxes.forEach(function(b){b.addEventListener('change',function(){var all=true;boxes.forEach(function(x){if(!x.checked)all=false});dn.style.display=all?'block':'none'})});
+})();
 </script>
 </body>
 </html>
